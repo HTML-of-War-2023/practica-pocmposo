@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Tecnología Innovadora (IA) - Kevin Contreras</title>
+    <style>
+        :root {
+            --bg-color: #0f0f12;
+            --card-bg: #1a1a20;
+            --text-color: #e0e0e0;
+            --accent-color: #00d4ff; /* Azul Cian Neón */
+            --secondary-accent: #ff007a; /* Magenta Neón */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* --- ENCABEZADO --- */
+        header {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1f1f2e 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--accent-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0 0 15px 0;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        .student-info {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            font-size: 1rem;
+            color: #fff;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .student-info span {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 20px;
+            border-radius: 5px;
+            border-left: 3px solid var(--secondary-accent);
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            border-left: 5px solid var(--secondary-accent);
+            padding-left: 15px;
+            margin-bottom: 30px;
+            color: white;
+            font-size: 1.8rem;
+        }
+
+        /* --- GALERÍA VISUAL (GRID) --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            background: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            position: relative;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 212, 255, 0.2);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 250px; /* Altura ajustada para tus imágenes */
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item p {
+            padding: 15px;
+            font-size: 0.9rem;
+            text-align: center;
+            margin: 0;
+            font-weight: bold;
+            color: #ccc;
+        }
+
+        /* --- SECCIÓN VIDEO --- */
+        .video-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .video-wrapper {
+            flex: 1;
+            min-width: 300px;
+            background: var(--card-bg);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .video-wrapper h3 {
+            margin-top: 0;
+            font-size: 1.1rem;
+            color: var(--accent-color);
+        }
+
+        iframe, video {
+            width: 100%;
+            border-radius: 5px;
+            aspect-ratio: 16/9;
+            background: black;
+        }
+
+        /* --- CUERPO DE TEXTO --- */
+        .content-text {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 4px solid var(--accent-color);
+            text-align: justify;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* --- FICHA TÉCNICA (TABLA) --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+
+        th {
+            background-color: #252530;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover {
+            background-color: #2a2a35;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #666;
+            border-top: 1px solid #333;
+            margin-top: 50px;
+        }
+
+        /* Estilo responsivo */
+        @media (max-width: 768px) {
+            .video-section {
+                flex-direction: column;
+            }
+            .student-info {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Página Tecnología Innovadora (IA)</h1>
+        <div class="student-info">
+            <span><strong>Alumno:</strong> Contreras Castañeda Kevin</span>
+            <span><strong>Materia:</strong> Tecnologías Innovadoras</span>
+            <span><strong>Profesor:</strong> Carlos Guillermo Gonzales Pomposo</span>
+            <span><strong>Matrícula:</strong> 202221391</span>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section id="galeria">
+            <h2>Galería Visual: Generación por IA</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="blue.png" alt="Concepto Azul" class="gallery-img">
+                    <p>Interfaz Holográfica (Blue)</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="green.png" alt="Concepto Verde" class="gallery-img">
+                    <p>Laboratorio Cibernético (Green)</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="pink.png" alt="Concepto Rosa" class="gallery-img">
+                    <p>Análisis de Datos (Pink)</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="blue.png" alt="Variación Azul" class="gallery-img">
+                    <p>Variación Conceptual IA</p>
+                </div>
+                 <div class="gallery-item">
+                    <img src="green.png" alt="Variación Verde" class="gallery-img">
+                    <p>Entorno Digital IA</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="video">
+            <h2>Tecnología en Acción</h2>
+            <div class="video-section">
+                <div class="video-wrapper">
+                    <h3>Loop Visual (Generado por IA)</h3>
+                    <video controls loop autoplay muted>
+                        <source src="cybergoth.mp4" type="video/mp4">
+                        Tu navegador no soporta video HTML5.
+                    </video>
+                </div>
+
+                <div class="video-wrapper">
+                    <h3>Explicación Técnica</h3>
+                    <iframe src="https://www.youtube.com/embed/sz-MZ1ya9Io" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="informacion">
+            <h2>Impacto Social y Tecnológico</h2>
+            <div class="content-text">
+                <p>
+                    La Inteligencia Artificial Generativa (IAG) aplicada al arte representa una democratización sin precedentes de la creatividad visual. Herramientas como Midjourney y DALL-E no solo automatizan procesos, sino que actúan como "copilotos creativos", permitiendo que personas sin habilidades técnicas de dibujo puedan materializar conceptos complejos en segundos. Esta innovación tecnológica utiliza redes neuronales de difusión que aprenden patrones de millones de imágenes para crear obras nuevas desde cero. Su impacto social es profundo: está redefiniendo los límites de la propiedad intelectual, acelerando los flujos de trabajo en industrias como la publicidad y los videojuegos, y desafiando nuestra definición tradicional de lo que significa ser un artista en el siglo XXI.
+                </p>
+            </div>
+        </section>
+
+        <section id="ficha-tecnica">
+            <h2>Ficha Técnica del Proyecto</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Detalle Técnico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Tecnología Base</strong></td>
+                        <td>Modelos de Difusión Latente y Redes Neuronales Convolucionales.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Software Utilizado</strong></td>
+                        <td>Midjourney v6, Stable Diffusion XL, DALL-E 3.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hardware Necesario</strong></td>
+                        <td>Procesamiento en la nube (Cloud Computing) o GPU NVIDIA RTX (8GB+ VRAM).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Lenguajes Comunes</strong></td>
+                        <td>Python (Librerías: PyTorch, TensorFlow).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Input (Entrada)</strong></td>
+                        <td>Prompts de Texto (Natural Language Processing).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Contreras Castañeda Kevin - Matrícula 202221391. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
